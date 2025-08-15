@@ -1,0 +1,16 @@
+{
+  "name": "polkadot-api-tutorial",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@polkadot-api/descriptors": "file:.papi/descriptors",
+    "@polkadot/api": "^16.4.4",
+    "polkadot-api": "^1.16.1"
+  }
+}
